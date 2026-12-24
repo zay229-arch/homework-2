@@ -2,6 +2,12 @@
 
 # Homework 2 - Implementing and Evaluating a Data Structure in C++
 
+## Where I Left Off
+
+- `LinkedList` is fully implemented (`src/linkedlist.cpp`)
+- `src/lib.cpp` has empty stubs for `HashSet::HashSet()` and `HashSet::~HashSet()` — **start here next**
+- Still needed: all other HashSet methods, Makefile, test interpreter, 10+ more tests, `.gitlab-ci.yml`, benchmarks, charts, and written analysis
+
 ⏰ **Due Date: 3/26/2026 EOD**
 
 ## Instructions 
